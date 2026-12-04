@@ -79,5 +79,4 @@ Why, for one hidden beam (z = 3.24 m; true wing expects 3.50, wrong wing expects
 Sharing the occluder saves ~2.5 nats per hidden beam but costs ~5.8 nats of prior once, while
 the wrong wing explains the same reading as a sharp wall hit, ~4.9 nats per beam better than
 the best occluded explanation. The dominant cost is emission sharpness, not the number of
-per-beam occlusion events. Discuss with the team: H1 as stated is unlikely to hold when the
-occluder stands on the wrong wing's wall line.
+per-beam occlusion events.
