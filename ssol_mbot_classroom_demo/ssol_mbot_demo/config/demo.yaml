@@ -1,0 +1,10 @@
+ssol_demo:
+  ros__parameters:
+    scan_topic: /scan
+    n_beams: 60
+    capture_frames: 8
+    tau_c: 0.95
+    likelihood_scale: 1.0
+    max_processing_hz: 5.0
+    save_folder: ~/ssol_demo_runs
+    load_saved_references: false
