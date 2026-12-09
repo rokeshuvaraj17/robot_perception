@@ -1,0 +1,15 @@
+ssol_demo:
+  ros__parameters:
+    scan_topic: /scan
+    n_beams: 120   # 3-degree spacing; partial doorway visibility is easier to resolve than with 60
+    capture_frames: 8
+    tau_c: 0.95
+    likelihood_scale: 1.0          # Original history-based experiment (unchanged)
+    live_likelihood_scale: 0.70    # Stronger live display sensitivity; only TEMPERING, not model accuracy
+    focus_enabled: true          # Add secondary reference-selected local-region diagnostic
+    focus_min_distinct_beams: 3  # Avoid a meaningless one- or two-beam ROI
+    focus_context_beams: 2       # Include adjacent corner/door returns as context
+    live_smoothing_alpha: 0.75    # 1=immediate, 0.75=light smoothing; responds within a few scans
+    max_processing_hz: 5.0
+    save_folder: ~/ssol_demo_runs
+    load_saved_references: false
