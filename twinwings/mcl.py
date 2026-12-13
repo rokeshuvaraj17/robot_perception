@@ -12,7 +12,7 @@ Design choice: mixture particle filter with paired particles.
   a shared random offset. A mode's mass therefore moves only when the scan
   evidence differs between the wings (the doorway cue or an occluder), not
   because one wing happened to draw a luckier particle. Without this, a
-  60-beam likelihood is so peaked that particle-sampling luck (~100 nats)
+  60-beam likelihood is so peaked that particle-sampling luck (median ~30, up to ~100 nats)
   swamps the occluder effect (~20 nats per scan) and the zero-asymmetry
   control commits at random instead of abstaining.
 """
@@ -40,6 +40,12 @@ class MotionNoise:
 
 
 class MCL:
+    """Mixture particle filter over the K aliased wings, with paired particles.
+
+    Particles are stored in K blocks of N/K (one per wing). `predict` applies odometry
+    with motion noise shared across the blocks, `update` weights by the scan
+    likelihood and resamples within each block, and `mode_masses` gives each wing's
+    posterior probability."""
     def __init__(self, world, likelihood, lidar: LidarConfig | None = None,
                  n_particles: int = 500, motion: MotionNoise | None = None,
                  resample_ess: float = 0.5, rng=None):
@@ -94,6 +100,7 @@ class MCL:
 
     # --------------------------------------------------------------- update
     def update(self, z):
+        """Weight particles by scan z (B,), resample within blocks if needed; the time taken is stored in last_update_ms."""
         t0 = time.perf_counter()
         r_exp = expected_ranges(self.world, self.particles, self.lidar)
         ll = self.likelihood.log_likelihood(z, r_exp)
@@ -112,6 +119,7 @@ class MCL:
         return lw - log_mass[:, None], log_mass
 
     def min_block_ess(self) -> float:
+        """Smallest effective sample size over the wing blocks."""
         lw, _ = self._block_logw()
         return float(np.min(1.0 / np.sum(np.exp(2 * lw), axis=1)))
 
@@ -132,6 +140,7 @@ class MCL:
 
     # ---------------------------------------------------------------- output
     def mode_masses(self) -> np.ndarray:
+        """Posterior probability of each wing, shape (K,)."""
         return np.exp(self._block_logw()[1])
 
     def estimate(self) -> np.ndarray:

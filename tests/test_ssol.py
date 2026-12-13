@@ -1,3 +1,4 @@
+"""Tests for the SSOL likelihood: normalization, prior, limiting cases and runtime."""
 import itertools
 
 import numpy as np

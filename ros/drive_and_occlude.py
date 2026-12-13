@@ -21,6 +21,7 @@ from twinwings.episode import DEFAULT_COMMANDS, _command_at  # noqa: E402
 
 
 class Driver(Node):
+    """Drives the robot along the fixed episode path by publishing /cmd_vel (and moves the occluder away after the dwell time)."""
     def __init__(self):
         super().__init__("ssol_driver")
         self.settle = self.declare_parameter("settle", 3.0).value
@@ -35,6 +36,7 @@ class Driver(Node):
         self.create_timer(0.05, self.tick)
 
     def tick(self):
+        """Timer callback: publish the velocity command for the current episode time."""
         now = self.get_clock().now().nanoseconds * 1e-9
         if now <= 0.0:
             return  # waiting for /clock
@@ -63,6 +65,7 @@ class Driver(Node):
 
 
 def main():
+    """Run the driver node until interrupted."""
     rclpy.init()
     node = Driver()
     try:

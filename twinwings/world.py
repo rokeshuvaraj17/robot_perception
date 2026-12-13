@@ -22,6 +22,7 @@ ROBOT_RADIUS = 0.12
 
 @dataclass
 class TwinWings:
+    """Map of two identical wings; only Wing A has doorway D, recessed by `asym` metres."""
     asym: float = 0.30
     wing_w: float = 7.0
     wing_h: float = 5.0
@@ -50,6 +51,7 @@ class TwinWings:
 
     # ------------------------------------------------------------------ layout
     def offset(self, k: int) -> float:
+        """x offset of wing k in the map frame."""
         return k * (self.wing_w + self.gap)
 
     def _wing_segments(self, k: int) -> np.ndarray:
@@ -77,6 +79,7 @@ class TwinWings:
 
     # ------------------------------------------------------------------ modes
     def wing_of(self, xy) -> np.ndarray:
+        """Index of the wing that contains each (x, y) point."""
         xy = np.asarray(xy, dtype=float).reshape(-1, 2)
         return (xy[:, 0] >= self.wing_w + 0.5 * self.gap).astype(int)
 
@@ -88,6 +91,7 @@ class TwinWings:
         return p
 
     def is_free(self, xy, margin: float = ROBOT_RADIUS) -> np.ndarray:
+        """True where a robot of radius `margin` fits: inside a wing and off every obstacle."""
         xy = np.asarray(xy, dtype=float).reshape(-1, 2)
         x, y = xy[:, 0], xy[:, 1]
         inside = np.zeros(len(xy), dtype=bool)
@@ -138,6 +142,7 @@ class OccluderTrack:
     speed: float = 0.5           # m/s once it starts moving
 
     def position(self, t: float) -> np.ndarray:
+        """Occluder centre at time t: in the doorway until `dwell`, then walking the waypoints."""
         wp = np.asarray(self.waypoints, dtype=float)
         if t <= self.dwell or len(wp) == 1:
             return wp[0]
@@ -150,6 +155,7 @@ class OccluderTrack:
         return wp[-1]
 
     def shapes(self, t: float):
+        """Ray-casting shapes (segments, circles) of the occluder at time t."""
         return occluder_shapes(self.kind, self.position(t))
 
 

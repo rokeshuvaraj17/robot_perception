@@ -74,4 +74,5 @@ def box_segments(x0, y0, x1, y1):
 
 
 def wrap_angle(a):
+    """Wrap angles to [-pi, pi)."""
     return (np.asarray(a) + np.pi) % (2 * np.pi) - np.pi

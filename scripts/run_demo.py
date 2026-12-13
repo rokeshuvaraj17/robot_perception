@@ -32,6 +32,7 @@ COLORS = {None: "0.4", "box": "tab:red", "person": "tab:orange", "chair": "tab:p
 
 
 def draw_world(ax, world, occ_xy=None, occ_kind=None):
+    """Draw the walls, doorway D, wing labels and (optionally) the occluder on a matplotlib axis."""
     for x0, y0, x1, y1 in world.segments:
         ax.plot([x0, x1], [y0, y1], color="k", lw=1.6)
     dx0, dx1 = world.door_x
@@ -53,6 +54,7 @@ def draw_world(ax, world, occ_xy=None, occ_kind=None):
 
 
 def main():
+    """Run one episode per occluder type, print the outcomes and save figures to out/."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--asym", type=float, default=0.30)
     ap.add_argument("--seed", type=int, default=1)

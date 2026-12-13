@@ -13,7 +13,11 @@ subsampled to `n_beams` evenly spaced bearings, as in the experiments.
 from __future__ import annotations
 
 import math
+import re
+import subprocess
 import sys
+import threading
+import time
 from pathlib import Path
 
 import numpy as np
@@ -35,10 +39,15 @@ WING_NAMES = ["Wing A", "Wing B"]
 
 
 def yaw_of(q):
+    """Yaw angle (rad) of a quaternion."""
     return math.atan2(2 * (q.w * q.z + q.x * q.y), 1 - 2 * (q.y * q.y + q.z * q.z))
 
 
 class SsolMcl(Node):
+    """ROS 2 node that runs the Twin Wings MCL on /scan and /odom.
+
+    Publishes each wing's posterior mass on /mcl/mode_mass and RViz markers for the
+    particles, the commit decision and the beams SSOL attributes to an occluder."""
     def __init__(self):
         super().__init__("ssol_mcl")
         p = self.declare_parameter
@@ -69,16 +78,36 @@ class SsolMcl(Node):
         self.pub_mass = self.create_publisher(Float32MultiArray, "/mcl/mode_mass", 10)
         self.create_subscription(Odometry, "/odom", self.on_odom, 20)
         self.create_subscription(LaserScan, "/scan", self.on_scan, qos_profile_sensor_data)
+        # simulator ground truth (sim only): where the occluder box really is, for display.
+        # Polled from Gazebo in a background thread; disabled with show_truth:=false.
+        self.box_truth = None
+        if p("show_truth", True).value:
+            threading.Thread(target=self._poll_box_truth, daemon=True).start()
         self.publish_map()
         self.get_logger().info(f"SSOL MCL ready: {lik_name}, asym {self.asym} m, {self.n_beams} beams, "
                                f"{self.n_particles} particles, tau_c {self.tau}")
 
     # ------------------------------------------------------------------ inputs
     def on_odom(self, msg: Odometry):
+        """Store the latest odometry pose (x, y, yaw)."""
         pp = msg.pose.pose
         self.odom = np.array([pp.position.x, pp.position.y, yaw_of(pp.orientation)])
 
+    def _poll_box_truth(self, period=1.0):
+        pat = re.compile(r"Name: occluder_box.*?\[\s*([-\d.]+)\s+([-\d.]+)\s+[-\d.]+\s*\]", re.S)
+        while rclpy.ok():
+            try:
+                out = subprocess.run(["gz", "model", "-m", "occluder_box", "-p"],
+                                     capture_output=True, text=True, timeout=5).stdout
+                m = pat.search(out)
+                if m:
+                    self.box_truth = (float(m.group(1)), float(m.group(2)))
+            except (OSError, subprocess.SubprocessError):
+                return  # no Gazebo (e.g. on the real robot): nothing to draw
+            time.sleep(period)
+
     def subsample(self, msg: LaserScan) -> np.ndarray:
+        """Pick the n_beams evenly spaced ranges from a LaserScan; invalid readings become nan."""
         ranges = np.asarray(msg.ranges, dtype=float)
         n = len(ranges)
         idx = np.round(((self.lidar.bearings() - msg.angle_min) % (2 * math.pi)) / msg.angle_increment).astype(int) % n
@@ -88,6 +117,7 @@ class SsolMcl(Node):
         return np.where(bad, np.nan, z)
 
     def on_scan(self, msg: LaserScan):
+        """Run one filter step (predict with odometry, update with the scan) and publish the results."""
         if self.odom is None:
             return
         t = msg.header.stamp.sec + 1e-9 * msg.header.stamp.nanosec
@@ -155,7 +185,25 @@ class SsolMcl(Node):
         ma.markers.append(m)
         ma.markers.append(self._walls(stamp))
         ma.markers.extend(self._ssol_view(stamp))
+        ma.markers.extend(self._box_view(stamp))
         self.pub_mark.publish(ma)
+
+    def _box_view(self, stamp):
+        """Red block where the occluder box really is (simulator ground truth).
+        The filter never uses this; it is only drawn so you can see the box."""
+        if self.box_truth is None:
+            return []
+        x, y = self.box_truth
+        box = Marker()
+        box.header.frame_id, box.header.stamp = "map", stamp
+        box.ns, box.id, box.type, box.action = "occluder_truth", 400, Marker.CUBE, Marker.ADD
+        box.pose.position.x, box.pose.position.y, box.pose.position.z = float(x), float(y), 0.3
+        box.pose.orientation.w = 1.0
+        box.scale.x, box.scale.y, box.scale.z = 1.0, 0.25, 0.6
+        box.color.r, box.color.g, box.color.b, box.color.a = 0.9, 0.1, 0.1, 0.85
+        label = self._text(401, stamp, x + 1.1, y - 0.35, "box (sim truth)", 0.28)
+        label.color.r, label.color.g, label.color.b = 1.0, 0.35, 0.35
+        return [box, label]
 
     def _ssol_view(self, stamp):
         """Show what SSOL believes: for the best particle of each wing, draw the
@@ -231,6 +279,7 @@ class SsolMcl(Node):
         return m
 
     def publish_map(self, res=0.05):
+        """Publish the Twin Wings walls as an occupancy grid on /map for RViz."""
         x_min, y_min = -1.0, -2.0
         x_max = self.world.offset(1) + self.world.wing_w + 1.0
         y_max = self.world.wing_h + 1.5
@@ -254,6 +303,7 @@ class SsolMcl(Node):
 
 
 def main():
+    """Run the MCL node until interrupted."""
     rclpy.init()
     node = SsolMcl()
     try:

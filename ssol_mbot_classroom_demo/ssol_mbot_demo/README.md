@@ -2,7 +2,7 @@
 
 **ROS 2 Jazzy / stationary RPLidar A1 / no motor commands**
 
-This package uses the team's actual `BeamMixture` and `SSOL` likelihood implementations from `robot_perception-main/twinwings/likelihoods.py` (copied unmodified into `ssol_mbot_demo/likelihoods.py`). It borrows the mBot class exercise's ROS 2 package structure, `/scan` best-effort subscription, launch style, and `rqt_image_view` workflow.
+This package uses the team's actual `BeamMixture` and `SSOL` likelihood implementations from this repository's `twinwings/likelihoods.py` (copied unmodified into `ssol_mbot_demo/likelihoods.py`). It borrows the mBot class exercise's ROS 2 package structure, `/scan` best-effort subscription, launch style, and `rqt_image_view` workflow.
 
 **What this does:** It compares the two scan likelihoods live against two *captured, unobstructed* LiDAR reference scans: scene A (the true scene, with a recess or distinguishing feature) and B (a similar alternative scene with a flat wall). Both use equal initial priors and receive identical scan updates. The resulting normalized **two-hypothesis probabilities** are displayed side by side. SSOL's posterior over occluded beams is also visualized. Each trial generates a CSV log.
 

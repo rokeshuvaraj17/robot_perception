@@ -26,6 +26,7 @@ WALL_T = 0.02
 
 
 def wall_links(segments):
+    """SDF <link> elements for the given wall segments (x0, y0, x1, y1)."""
     links = []
     for i, (x0, y0, x1, y1) in enumerate(segments):
         length = math.hypot(x1 - x0, y1 - y0)
@@ -45,6 +46,7 @@ def wall_links(segments):
 
 
 def world_sdf(world: TwinWings, occ_xy) -> str:
+    """Gazebo world SDF for the Twin Wings map with the occluder box at occ_xy."""
     cx = (world.offset(1) + world.wing_w) / 2
     box = "<geometry><box><size>1.0 0.25 0.6</size></box></geometry>"
     return f"""<?xml version="1.0"?>
@@ -98,6 +100,7 @@ def world_sdf(world: TwinWings, occ_xy) -> str:
 
 
 def robot_sdf(tb3_models: Path) -> str:
+    """TurtleBot3 burger SDF with its LiDAR retuned to the RPLidar A1 (0.15-12 m, 5.5 Hz)."""
     src = (tb3_models / "turtlebot3_burger" / "model.sdf").read_text()
     src = src.replace('<model name="turtlebot3_burger">', '<model name="burger_a1">')
     lidar = src[src.index('name="hls_lfcd_lds"'):]
@@ -109,6 +112,7 @@ def robot_sdf(tb3_models: Path) -> str:
 
 
 def main():
+    """Write the world and robot model for a given asymmetry to ros/generated/."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--asym", type=float, default=0.30)
     ap.add_argument("--tb3-models", default="/opt/ros/jazzy/share/turtlebot3_gazebo/models")

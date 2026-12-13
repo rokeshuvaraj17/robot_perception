@@ -26,9 +26,9 @@ Visualization Manager:
         Reliability Policy: Reliable
         History Policy: Keep Last
       Shape: Arrow (Flat)
-      Color: 0; 170; 60
+      Color: 60; 230; 90
       Alpha: 1
-      Arrow 2D Length: 0.25
+      Arrow 2D Length: 0.3
     - Class: rviz_default_plugins/LaserScan
       Name: Scan
       Enabled: true
@@ -76,8 +76,8 @@ Visualization Manager:
       Class: rviz_default_plugins/TopDownOrtho
       Name: Current View
       X: 8
-      Y: 2.2
-      Scale: 48
+      Y: 2.3
+      Scale: 95
       Angle: 0
       Target Frame: <Fixed Frame>
       Value: TopDownOrtho (rviz_default_plugins)
@@ -85,7 +85,7 @@ Visualization Manager:
 Window Geometry:
   Displays:
     collapsed: true
-  Height: 700
-  Width: 1100
+  Height: 1150
+  Width: 2000
   X: 0
   Y: 0

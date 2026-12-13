@@ -23,6 +23,7 @@ START = {"x": "3.6", "y": "1.8", "yaw": "1.5708"}
 
 
 def generate_launch_description():
+    """Start Gazebo, the robot, the ROS-Gazebo bridges, RViz, the MCL node and (optionally) the driver."""
     tb3 = get_package_share_directory("turtlebot3_gazebo")
     sim = {"use_sim_time": True}
     drive, gui = LaunchConfiguration("drive"), LaunchConfiguration("gui")

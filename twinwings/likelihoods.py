@@ -27,6 +27,7 @@ _LOG_FLOOR = 1e-300
 
 
 class ScanLikelihood(Protocol):
+    """Interface every scan likelihood implements (BeamMixture, SSOL, comparators)."""
     name: str
 
     def log_likelihood(self, z: np.ndarray, r_exp: np.ndarray) -> np.ndarray: ...
@@ -49,6 +50,10 @@ class BeamMixture:
     name: str = "beam_mixture"
 
     def log_likelihood(self, z: np.ndarray, r_exp: np.ndarray) -> np.ndarray:
+        """Log-likelihood of scan z (B,) for each particle's expected ranges r_exp (N, B).
+
+        Each beam is scored independently with the hit / short / max / random mixture and
+        the per-beam log values are summed. Returns an array of shape (N,)."""
         z = np.asarray(z, dtype=float)[None, :]
         valid = ~np.isnan(z)
         zz = np.where(valid, z, 0.0)
@@ -226,6 +231,10 @@ class SSOL:
         return log_f, terms
 
     def log_likelihood(self, z, r_exp):
+        """Log-likelihood of scan z (B,) for each particle's expected ranges r_exp (N, B).
+
+        Sums over every occluded sector mu (log-sum-exp), or takes the best one when
+        `combine == "max"`. Returns an array of shape (N,)."""
         log_f, terms = self._mask_terms(z, r_exp)
         mix = terms.max(axis=1) if self.combine == "max" else _logsumexp_rows(terms)
         return log_f.sum(axis=1) + mix

@@ -10,6 +10,7 @@ from .geometry import raycast
 
 @dataclass
 class LidarConfig:
+    """RPLidar A1-like scan model: beam count, range limits, rate and noise."""
     n_beams: int = 60          # |B|, evenly spaced over 360 deg (Nav2 default max_beams)
     min_range: float = 0.15
     max_range: float = 12.0
@@ -20,6 +21,7 @@ class LidarConfig:
     dropout: float = 0.005     # probability a valid return is lost (-> no-return)
 
     def bearings(self) -> np.ndarray:
+        """Beam bearings in the robot frame (rad), evenly spaced over 360 degrees."""
         return self.offset + 2 * np.pi * np.arange(self.n_beams) / self.n_beams
 
 

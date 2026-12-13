@@ -30,6 +30,7 @@ DEFAULT_COMMANDS = [
 
 @dataclass
 class EpisodeSpec:
+    """Settings for one 60 s episode: asymmetry, occluder, true wing, seed and robot path."""
     asym: float = 0.30
     occluder: str | None = "box"     # "person" | "chair" | "box" | None
     true_wing: int = 0
@@ -44,6 +45,7 @@ class EpisodeSpec:
 
 @dataclass
 class EpisodeResult:
+    """Per-update history of one episode (posterior masses, poses, timing) plus the commit rule."""
     spec: EpisodeSpec
     likelihood_name: str
     times: np.ndarray            # (T,)
@@ -56,9 +58,11 @@ class EpisodeResult:
     snapshots: dict              # time -> (particles, weights)
 
     def commit(self, tau_c: float = 0.95):
+        """Return (wing, time) of the first wing whose mass reaches tau_c, or (None, duration) to abstain."""
         return commit_decision(self.masses, self.times, tau_c, self.spec.duration)
 
     def outcome(self, tau_c: float = 0.95) -> str:
+        """Classify the episode at threshold tau_c as 'correct', 'wrong' or 'abstain'."""
         k, _ = self.commit(tau_c)
         if k is None:
             return "abstain"
@@ -100,6 +104,11 @@ def _command_at(commands, t):
 def run_episode(spec: EpisodeSpec, likelihood, n_particles: int = 500,
                 lidar: LidarConfig | None = None, motion: MotionNoise | None = None,
                 snapshot_times=(0.0, 5.0, 15.0, 30.0, 60.0)) -> EpisodeResult:
+    """Simulate one episode and run the filter with the given scan likelihood.
+
+    The robot follows `spec.commands`; the occluder (if any) stands in doorway D for
+    `spec.dwell` seconds and then walks away. World noise and filter noise use separate
+    seeds, so different likelihoods see identical scans for the same spec."""
     lidar = lidar or LidarConfig()
     world = TwinWings(asym=spec.asym)
     rng_world = np.random.default_rng(spec.seed)            # sensor + odometry noise
