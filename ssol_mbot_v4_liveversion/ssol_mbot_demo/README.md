@@ -27,7 +27,7 @@ cannot guarantee that SSOL will beat the baseline.
 > services are unchanged. Opening `/ssol_demo/image` in rqt shows the updated dashboard.
 
 
-This package uses the team's actual `BeamMixture` and `SSOL` likelihood implementations from this repository's `twinwings/likelihoods.py` (copied unmodified into `ssol_mbot_demo/likelihoods.py`). It borrows the mBot class exercise's ROS 2 package structure, `/scan` best-effort subscription, launch style, and `rqt_image_view` workflow.
+This package uses the team's actual `BeamMixture` and `SSOL` likelihood implementations from `robot_perception-main/twinwings/likelihoods.py` (copied unmodified into `ssol_mbot_demo/likelihoods.py`). It borrows the mBot class exercise's ROS 2 package structure, `/scan` best-effort subscription, launch style, and `rqt_image_view` workflow.
 
 **What this does:** It compares the two scan likelihoods live against two *captured, unobstructed* LiDAR reference scans: scene A (the true scene, with a recess or distinguishing feature) and B (a similar alternative scene with a flat wall). Both use equal initial priors and receive identical scan updates. The dashboard displays responsive, **tempered scan-level two-hypothesis preferences** as its main bars and retains the original accumulated probabilities as a smaller diagnostic. SSOL's posterior over occluded beams is also visualized. Each trial generates a CSV log.
 

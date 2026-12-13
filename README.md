@@ -34,6 +34,7 @@ L_SSOL(z | x) = sum_mu  pi(mu) * prod_{b in mu} g_b(z_b | x) * prod_{b not in mu
 | `ssol_mbot_classroom_demo/` | First stationary MBot demo (ROS 2 package `ssol_mbot_demo`) |
 | `ssol_mbot_v4_liveversion/` | Latest MBot demo (version 4): live scan preferences and a reference-region diagnostic; see its `START_HERE_V4.md` |
 | `docs/` | Project reports (see below) |
+| `robot_perception-main/` | Snapshot of the first version of this code, as uploaded by the team (the MBot demos' likelihoods were copied from it) |
 
 ### Python core (`twinwings/`)
 
