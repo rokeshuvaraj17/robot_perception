@@ -1,0 +1,46 @@
+#usda 1.0
+(
+    customLayerData = {
+        string "ssol:occluder" = "box"
+        double "ssol:scan_height_m" = 0.2
+        string "ssol:source" = "sim/scenes/occluders.py"
+    }
+    defaultPrim = "box"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "box"
+{
+    def "Looks"
+    {
+        def Material "mat"
+        {
+            token outputs:surface.connect = </box/Looks/mat/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.6, 0.42, 0.25)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+    }
+
+    def Xform "geom"
+    {
+        def Cube "box" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </box/Looks/mat>
+            color3f[] primvars:displayColor = [(0.6, 0.42, 0.25)]
+            double size = 1
+            float3 xformOp:scale = (0.2, 0.45, 0.6)
+            double3 xformOp:translate = (0, 0, 0.3)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+}
+

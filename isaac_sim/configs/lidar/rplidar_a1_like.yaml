@@ -1,0 +1,24 @@
+# Simulated RPLidar-A1-like planar scanner (RTX generic rotary OmniLidar).
+# Proposal Sec. VII: 0.15-12 m, <= 1 deg resolution, 5.5 Hz (~182 ms/rev).
+# Deviation: Isaac Sim 6.2 stores scanRateBaseHz / patternFiringRateHz as unsigned integers, so 5.5 Hz
+# cannot be authored. 5 Hz (200 ms/rev) is used; the A1's motor speed is adjustable and 5 Hz is within its range.
+name: rplidar_a1_like
+scan_rate_hz: 5            # revolutions per second (integer in this Isaac build)
+firings_per_rev: 360       # 1.0 deg angular step
+near_range_m: 0.15
+far_range_m: 12.0
+# RTX rangeAccuracyM is a scale factor, not a constant std: measured sigma grows ~linearly with range
+# (rangeAccuracyM = 0.01 gave sigma ~0.2% of range). 0.03 targets sigma ~0.5% of range, A1-like ("<1% of
+# distance"). Verified per range bin by sim/sensors/validate_sensors.py --phase noise.
+range_noise_std_m: 0.03
+range_noise_target_frac: 0.005
+azimuth_noise_std_deg: 0.0
+rotation: CW               # azimuth sweeps 0, -1, -2, ... deg (sensor frame, CCW-positive angles)
+keep_no_return: true       # skipDroppingInvalidPoints: no-return firings are kept with range 0 -> symbol "none"
+mount_xyz_m: [0.0, 0.0, 0.20]   # in base_link; scan height 0.20 m
+mount_yaw_rad: 0.0
+# Measured: the RTX sensor renders a frame's firings from the scene state set 3 updates earlier
+# (identical with synchronous rendering). The runtime therefore sets the scene for time now + (3 + 0.5) frames,
+# so each firing sees the scene at its own firing time (+/- half a frame). Validated by sim/sensors/validate_sensors.py.
+render_latency_frames: 3
+render_hz: 60
