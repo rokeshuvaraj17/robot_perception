@@ -1,0 +1,24 @@
+# Low-cost differential-drive robot (kinematic in simulation). Units: SI.
+name: lowcost_diff_drive
+wheel_radius_m: 0.033
+track_width_m: 0.160
+max_linear_mps: 0.30
+max_angular_radps: 1.0
+max_linear_accel: 0.5
+max_angular_accel: 2.0
+footprint_radius_m: 0.11
+gt_rate_hz: 200            # ground-truth integration rate (evaluation only)
+
+odometry:                  # wheel encoders, published as cumulative tick counts
+  rate_hz: 50
+  ticks_per_rev: 1024
+  scale_error_std: 0.01    # per-wheel multiplicative radius error, drawn once per episode
+  track_error_std: 0.005   # multiplicative effective-track error, drawn once per episode
+  slip_noise_frac: 0.02    # per-sample white noise on each wheel increment, std = frac * |increment|
+  slip_noise_floor_rad: 0.0005  # additive std per sample (rad of wheel rotation)
+
+gyro:                      # yaw-rate gyro
+  rate_hz: 100
+  noise_density_radps_rthz: 0.003   # white noise; per-sample std = density * sqrt(rate)
+  bias_std_radps: 0.002             # constant turn-on bias, drawn once per episode
+  bias_walk_radps_rthz: 0.0001      # bias random walk

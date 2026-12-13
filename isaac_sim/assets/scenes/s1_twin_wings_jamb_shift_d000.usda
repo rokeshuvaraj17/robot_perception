@@ -1,0 +1,425 @@
+#usda 1.0
+(
+    customLayerData = {
+        string "ssol:cue_mode" = "jamb_shift"
+        double "ssol:delta_m" = 0
+        string "ssol:generator" = "sim/scenes/build_twin_wings_usd.py"
+        string "ssol:geometry_hash" = "0127ded4f358f3e4"
+        string "ssol:map_stem" = "s1_twin_wings_jamb_shift_d000"
+        string "ssol:scene" = "S1_twin_wings"
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def PhysicsScene "PhysicsScene"
+    {
+    }
+
+    def "Looks"
+    {
+        def Material "wall"
+        {
+            token outputs:surface.connect = </World/Looks/wall/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.72, 0.72, 0.7)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "cue_wall"
+        {
+            token outputs:surface.connect = </World/Looks/cue_wall/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.45, 0.2)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "floor"
+        {
+            token outputs:surface.connect = </World/Looks/floor/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.35, 0.36, 0.38)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "person"
+        {
+            token outputs:surface.connect = </World/Looks/person/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.95, 0.55, 0.15)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "chair"
+        {
+            token outputs:surface.connect = </World/Looks/chair/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.25, 0.45, 0.85)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "box"
+        {
+            token outputs:surface.connect = </World/Looks/box/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.6, 0.42, 0.25)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+    }
+
+    def Cube "Floor" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+    )
+    {
+        rel material:binding = </World/Looks/floor>
+        color3f[] primvars:displayColor = [(0.35, 0.36, 0.38)]
+        double size = 1
+        float3 xformOp:scale = (24.3, 10.3, 0.1)
+        double3 xformOp:translate = (0, 0, -0.05)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Scope "Walls"
+    {
+        def Cube "A_outer_west" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 8.3, 2.5)
+            double3 xformOp:translate = (-11.075, 0, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_outer_north" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (8.15, 0.15, 2.5)
+            double3 xformOp:translate = (-6.925, 4.075, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_outer_south" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (8.15, 0.15, 2.5)
+            double3 xformOp:translate = (-6.925, -4.075, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_outer_east_n" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 3, 2.5)
+            double3 xformOp:translate = (-2.925, 2.5, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_outer_east_s" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 3, 2.5)
+            double3 xformOp:translate = (-2.925, -2.5, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_room_south_w" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/cue_wall>
+            color3f[] primvars:displayColor = [(0.85, 0.45, 0.2)]
+            double size = 1
+            float3 xformOp:scale = (1.4, 0.15, 2.5)
+            double3 xformOp:translate = (-10.3, 1.575, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_room_south_e" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/cue_wall>
+            color3f[] primvars:displayColor = [(0.85, 0.45, 0.2)]
+            double size = 1
+            float3 xformOp:scale = (1.2, 0.15, 2.5)
+            double3 xformOp:translate = (-8.1, 1.575, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_room_east" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 2.35, 2.5)
+            double3 xformOp:translate = (-7.575, 2.825, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_partition_stub" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 2.2, 2.5)
+            double3 xformOp:translate = (-5.925, -2.9, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_pillar" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.4, 0.4, 2.5)
+            double3 xformOp:translate = (-9, -1.5, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "A_nook_wall" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (1.6, 0.15, 2.5)
+            double3 xformOp:translate = (-3.8, 2.4749999999999996, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_outer_west" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 8.3, 2.5)
+            double3 xformOp:translate = (11.075, 0, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_outer_north" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (8.15, 0.15, 2.5)
+            double3 xformOp:translate = (6.925, -4.075, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_outer_south" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (8.15, 0.15, 2.5)
+            double3 xformOp:translate = (6.925, 4.075, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_outer_east_n" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 3, 2.5)
+            double3 xformOp:translate = (2.925, -2.5, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_outer_east_s" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 3, 2.5)
+            double3 xformOp:translate = (2.925, 2.5, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_room_south_w" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/cue_wall>
+            color3f[] primvars:displayColor = [(0.85, 0.45, 0.2)]
+            double size = 1
+            float3 xformOp:scale = (1.4, 0.15, 2.5)
+            double3 xformOp:translate = (10.3, -1.575, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_room_south_e" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/cue_wall>
+            color3f[] primvars:displayColor = [(0.85, 0.45, 0.2)]
+            double size = 1
+            float3 xformOp:scale = (1.2, 0.15, 2.5)
+            double3 xformOp:translate = (8.1, -1.575, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_room_east" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 2.35, 2.5)
+            double3 xformOp:translate = (7.575, -2.825, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_partition_stub" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.15, 2.2, 2.5)
+            double3 xformOp:translate = (5.925, 2.9, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_pillar" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (0.4, 0.4, 2.5)
+            double3 xformOp:translate = (9, 1.5, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "B_nook_wall" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (1.6, 0.15, 2.5)
+            double3 xformOp:translate = (3.8, -2.4749999999999996, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "corridor_north" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (5.7, 0.15, 2.5)
+            double3 xformOp:translate = (0, 1.075, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "corridor_south" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/wall>
+            color3f[] primvars:displayColor = [(0.72, 0.72, 0.7)]
+            double size = 1
+            float3 xformOp:scale = (5.7, 0.15, 2.5)
+            double3 xformOp:translate = (0, -1.075, 1.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def "Lights"
+    {
+        def DomeLight "Dome"
+        {
+            float inputs:intensity = 250
+        }
+
+        def DistantLight "Sun"
+        {
+            float inputs:intensity = 600
+            float3 xformOp:rotateXYZ = (25, 15, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+    }
+
+    def Scope "Occluders"
+    {
+    }
+}
+

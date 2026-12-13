@@ -1,0 +1,3433 @@
+{
+ "manifest": "s1_stress",
+ "master_seed": 20261207,
+ "episode_s": 60.0,
+ "design": "DIAGNOSTIC cue-occlusion stress set: occluder holds in front of doorway D (cue-referenced); new trajectories with cue out of view >= 3 s at start",
+ "trajectories": [
+  {
+   "start_pose_wingA": [
+    -8.930053272274993,
+    -2.91171788485914,
+    -2.466486323603083
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -10.082370398055478,
+     -2.1788708000404267
+    ],
+    [
+     "drive_to",
+     -6.943910659778222,
+     -3.2665180638207474
+    ],
+    [
+     "drive_to",
+     -7.505544369277111,
+     0.2643786753766424
+    ]
+   ],
+   "first_cue_visible_s": 3.6,
+   "cue_visible_scans": 275,
+   "plan_end_s": 37.065,
+   "attempts": 1,
+   "traj_id": "stress_t00",
+   "split": "stress",
+   "wing": "A",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    0
+   ],
+   "start_pose": [
+    -8.930053272274993,
+    -2.91171788485914,
+    -2.466486323603083
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     -10.082370398055478,
+     -2.1788708000404267
+    ],
+    [
+     "drive_to",
+     -6.943910659778222,
+     -3.2665180638207474
+    ],
+    [
+     "drive_to",
+     -7.505544369277111,
+     0.2643786753766424
+    ]
+   ]
+  },
+  {
+   "start_pose_wingA": [
+    -6.65488460493412,
+    2.0190880626298755,
+    -1.5660944777954695
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -7.851230027885332,
+     0.21276684278617886
+    ],
+    [
+     "drive_to",
+     -5.677191318638131,
+     -0.7606155895823932
+    ],
+    [
+     "drive_to",
+     -4.9705387954219535,
+     -2.699026466974626
+    ],
+    [
+     "drive_to",
+     -3.5296202075732346,
+     -1.7920739059381496
+    ]
+   ],
+   "first_cue_visible_s": 3.8000000000000003,
+   "cue_visible_scans": 282,
+   "plan_end_s": 37.035000000000004,
+   "attempts": 1,
+   "traj_id": "stress_t01",
+   "split": "stress",
+   "wing": "B",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    13
+   ],
+   "start_pose": [
+    6.65488460493412,
+    -2.0190880626298755,
+    1.5754981757943236
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     7.851230027885332,
+     -0.21276684278617886
+    ],
+    [
+     "drive_to",
+     5.677191318638131,
+     0.7606155895823932
+    ],
+    [
+     "drive_to",
+     4.9705387954219535,
+     2.699026466974626
+    ],
+    [
+     "drive_to",
+     3.5296202075732346,
+     1.7920739059381496
+    ]
+   ]
+  },
+  {
+   "start_pose_wingA": [
+    -6.517394097065325,
+    2.4350434138956185,
+    -0.46126070578037437
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -7.442679046305521,
+     0.19335023810550478
+    ],
+    [
+     "drive_to",
+     -3.6587360384066203,
+     -3.236546711721817
+    ],
+    [
+     "drive_to",
+     -4.818446247383731,
+     -2.030604687659296
+    ],
+    [
+     "drive_to",
+     -5.9945476557674136,
+     0.8107206328956291
+    ]
+   ],
+   "first_cue_visible_s": 6.2,
+   "cue_visible_scans": 270,
+   "plan_end_s": 51.515,
+   "attempts": 1,
+   "traj_id": "stress_t02",
+   "split": "stress",
+   "wing": "A",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    26
+   ],
+   "start_pose": [
+    -6.517394097065325,
+    2.4350434138956185,
+    -0.46126070578037437
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     -7.442679046305521,
+     0.19335023810550478
+    ],
+    [
+     "drive_to",
+     -3.6587360384066203,
+     -3.236546711721817
+    ],
+    [
+     "drive_to",
+     -4.818446247383731,
+     -2.030604687659296
+    ],
+    [
+     "drive_to",
+     -5.9945476557674136,
+     0.8107206328956291
+    ]
+   ]
+  },
+  {
+   "start_pose_wingA": [
+    -3.5440276717978954,
+    1.5731579442845716,
+    -0.1506214818659366
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -5.087762010735757,
+     -3.5269437850906895
+    ],
+    [
+     "drive_to",
+     -4.336543023605925,
+     -1.3143920754696747
+    ]
+   ],
+   "first_cue_visible_s": 4.0,
+   "cue_visible_scans": 230,
+   "plan_end_s": 32.575,
+   "attempts": 2,
+   "traj_id": "stress_t03",
+   "split": "stress",
+   "wing": "B",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    36
+   ],
+   "start_pose": [
+    3.5440276717978954,
+    -1.5731579442845716,
+    2.9909711717238565
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     5.087762010735757,
+     3.5269437850906895
+    ],
+    [
+     "drive_to",
+     4.336543023605925,
+     1.3143920754696747
+    ]
+   ]
+  },
+  {
+   "start_pose_wingA": [
+    -4.899624652784493,
+    -3.5392704800751638,
+    0.6313948729329839
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -4.599386223577854,
+     0.2806640313835391
+    ],
+    [
+     "drive_to",
+     -7.490769792309579,
+     -0.019025518062162128
+    ],
+    [
+     "drive_to",
+     -5.5149117961397405,
+     3.44113545707963
+    ]
+   ],
+   "first_cue_visible_s": 3.8000000000000003,
+   "cue_visible_scans": 161,
+   "plan_end_s": 43.86,
+   "attempts": 3,
+   "traj_id": "stress_t04",
+   "split": "stress",
+   "wing": "A",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    44
+   ],
+   "start_pose": [
+    -4.899624652784493,
+    -3.5392704800751638,
+    0.6313948729329839
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     -4.599386223577854,
+     0.2806640313835391
+    ],
+    [
+     "drive_to",
+     -7.490769792309579,
+     -0.019025518062162128
+    ],
+    [
+     "drive_to",
+     -5.5149117961397405,
+     3.44113545707963
+    ]
+   ]
+  },
+  {
+   "start_pose_wingA": [
+    -4.7661596206862615,
+    3.185216649774609,
+    1.4777834074142184
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -7.7043102816969045,
+     -1.4633874797424697
+    ],
+    [
+     "drive_to",
+     -6.246466816657282,
+     -0.8896169761020181
+    ],
+    [
+     "drive_to",
+     -3.888498709677223,
+     -2.052076366736266
+    ]
+   ],
+   "first_cue_visible_s": 10.4,
+   "cue_visible_scans": 248,
+   "plan_end_s": 41.64,
+   "attempts": 1,
+   "traj_id": "stress_t05",
+   "split": "stress",
+   "wing": "B",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    51
+   ],
+   "start_pose": [
+    4.7661596206862615,
+    -3.185216649774609,
+    -1.6638092461755747
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     7.7043102816969045,
+     1.4633874797424697
+    ],
+    [
+     "drive_to",
+     6.246466816657282,
+     0.8896169761020181
+    ],
+    [
+     "drive_to",
+     3.888498709677223,
+     2.052076366736266
+    ]
+   ]
+  },
+  {
+   "start_pose_wingA": [
+    -5.02915074262833,
+    3.143281788518701,
+    1.4329466190112514
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -6.47194124307978,
+     3.1658191741407906
+    ],
+    [
+     "drive_to",
+     -4.573254238938221,
+     -2.490790092956111
+    ],
+    [
+     "drive_to",
+     -5.950298861180178,
+     3.3252940075093154
+    ]
+   ],
+   "first_cue_visible_s": 16.8,
+   "cue_visible_scans": 149,
+   "plan_end_s": 54.585,
+   "attempts": 2,
+   "traj_id": "stress_t06",
+   "split": "stress",
+   "wing": "A",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    53
+   ],
+   "start_pose": [
+    -5.02915074262833,
+    3.143281788518701,
+    1.4329466190112514
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     -6.47194124307978,
+     3.1658191741407906
+    ],
+    [
+     "drive_to",
+     -4.573254238938221,
+     -2.490790092956111
+    ],
+    [
+     "drive_to",
+     -5.950298861180178,
+     3.3252940075093154
+    ]
+   ]
+  },
+  {
+   "start_pose_wingA": [
+    -5.763016193319827,
+    2.544819864838086,
+    0.4232395403449867
+   ],
+   "segments": [
+    [
+     "drive_to",
+     -5.514947873902998,
+     3.5478030858543503
+    ],
+    [
+     "drive_to",
+     -4.863086965523268,
+     -0.5490316682326304
+    ],
+    [
+     "drive_to",
+     -5.167655910070352,
+     -1.9506523768528652
+    ],
+    [
+     "drive_to",
+     -4.287971562056896,
+     1.710631292044913
+    ]
+   ],
+   "first_cue_visible_s": 16.8,
+   "cue_visible_scans": 129,
+   "plan_end_s": 46.15,
+   "attempts": 1,
+   "traj_id": "stress_t07",
+   "split": "stress",
+   "wing": "B",
+   "seed_entropy": "20261207",
+   "seed_spawn_key": [
+    61
+   ],
+   "start_pose": [
+    5.763016193319827,
+    -2.544819864838086,
+    -2.718353113244806
+   ],
+   "segments_world": [
+    [
+     "drive_to",
+     5.514947873902998,
+     -3.5478030858543503
+    ],
+    [
+     "drive_to",
+     4.863086965523268,
+     0.5490316682326304
+    ],
+    [
+     "drive_to",
+     5.167655910070352,
+     1.9506523768528652
+    ],
+    [
+     "drive_to",
+     4.287971562056896,
+     -1.710631292044913
+    ]
+   ]
+  }
+ ],
+ "episodes": [
+  {
+   "episode_id": "s1st_stress_t00_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t00",
+   "cluster_id": "stress_t00",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.933910183038547,
+      1.1047212952801178
+     ],
+     [
+      -5.9572621448887695,
+      -0.3676922508806244
+     ]
+    ],
+    "speed_mps": 1.1502781136206353,
+    "dwell_s": [
+     20.656560408615153,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.4297844367164534,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 20.656560408615153,
+    "planned_hidden_scans_12s": 24,
+    "dist_from_cue_m": 0.4777059544642213,
+    "waypoints": [
+     [
+      -8.933910183038547,
+      1.1047212952801178
+     ],
+     [
+      -5.9572621448887695,
+      -0.3676922508806244
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    0,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t00_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t00",
+   "cluster_id": "stress_t00",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.933910183038547,
+      1.1047212952801178
+     ],
+     [
+      -5.9572621448887695,
+      -0.3676922508806244
+     ]
+    ],
+    "speed_mps": 1.1502781136206353,
+    "dwell_s": [
+     20.656560408615153,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.4297844367164534,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 20.656560408615153,
+    "planned_hidden_scans_12s": 24,
+    "dist_from_cue_m": 0.4777059544642213,
+    "waypoints": [
+     [
+      -8.933910183038547,
+      1.1047212952801178
+     ],
+     [
+      -5.9572621448887695,
+      -0.3676922508806244
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    0,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t00_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t00",
+   "cluster_id": "stress_t00",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.959155654603983,
+      1.1579707229668958
+     ],
+     [
+      -3.2316656170922577,
+      -0.28995910251487533
+     ]
+    ],
+    "speed_mps": 0.2727591105013658,
+    "dwell_s": [
+     17.717664421554723,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.4727905786220563,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 17.717664421554723,
+    "planned_hidden_scans_12s": 36,
+    "dist_from_cue_m": 0.43107815397532906,
+    "waypoints": [
+     [
+      -8.959155654603983,
+      1.1579707229668958
+     ],
+     [
+      -3.2316656170922577,
+      -0.28995910251487533
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    0,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t00_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t00",
+   "cluster_id": "stress_t00",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.959155654603983,
+      1.1579707229668958
+     ],
+     [
+      -3.2316656170922577,
+      -0.28995910251487533
+     ]
+    ],
+    "speed_mps": 0.2727591105013658,
+    "dwell_s": [
+     17.717664421554723,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.4727905786220563,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 17.717664421554723,
+    "planned_hidden_scans_12s": 36,
+    "dist_from_cue_m": 0.43107815397532906,
+    "waypoints": [
+     [
+      -8.959155654603983,
+      1.1579707229668958
+     ],
+     [
+      -3.2316656170922577,
+      -0.28995910251487533
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    0,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t00_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t00",
+   "cluster_id": "stress_t00",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.900484411251139,
+      0.7411657019877753
+     ],
+     [
+      -5.842724731782188,
+      -1.1105904867622434
+     ]
+    ],
+    "speed_mps": 0.3576942628545111,
+    "dwell_s": [
+     21.90663698148581,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1958728291797918,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 21.90663698148581,
+    "planned_hidden_scans_12s": 13,
+    "dist_from_cue_m": 0.8353611867455379,
+    "waypoints": [
+     [
+      -8.900484411251139,
+      0.7411657019877753
+     ],
+     [
+      -5.842724731782188,
+      -1.1105904867622434
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    0,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t00_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t00",
+   "cluster_id": "stress_t00",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.900484411251139,
+      0.7411657019877753
+     ],
+     [
+      -5.842724731782188,
+      -1.1105904867622434
+     ]
+    ],
+    "speed_mps": 0.3576942628545111,
+    "dwell_s": [
+     21.90663698148581,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1958728291797918,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 21.90663698148581,
+    "planned_hidden_scans_12s": 13,
+    "dist_from_cue_m": 0.8353611867455379,
+    "waypoints": [
+     [
+      -8.900484411251139,
+      0.7411657019877753
+     ],
+     [
+      -5.842724731782188,
+      -1.1105904867622434
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    0,
+    2,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t01_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t01",
+   "cluster_id": "stress_t01",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.655035047147784,
+      1.1592230597844857
+     ],
+     [
+      -5.532109617364739,
+      0.7225392616714306
+     ]
+    ],
+    "speed_mps": 0.919929723734314,
+    "dwell_s": [
+     14.923556205838779,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1927748528832889,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 14.923556205838779,
+    "planned_hidden_scans_12s": 27,
+    "dist_from_cue_m": 0.4592186808652735,
+    "waypoints": [
+     [
+      8.655035047147784,
+      -1.1592230597844857
+     ],
+     [
+      5.532109617364739,
+      -0.7225392616714306
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    1,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t01_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t01",
+   "cluster_id": "stress_t01",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.655035047147784,
+      1.1592230597844857
+     ],
+     [
+      -5.532109617364739,
+      0.7225392616714306
+     ]
+    ],
+    "speed_mps": 0.919929723734314,
+    "dwell_s": [
+     14.923556205838779,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1927748528832889,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 14.923556205838779,
+    "planned_hidden_scans_12s": 27,
+    "dist_from_cue_m": 0.4592186808652735,
+    "waypoints": [
+     [
+      8.655035047147784,
+      -1.1592230597844857
+     ],
+     [
+      5.532109617364739,
+      -0.7225392616714306
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    1,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t01_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t01",
+   "cluster_id": "stress_t01",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.543823419809998,
+      1.1830320525695068
+     ],
+     [
+      -6.7145588446614015,
+      -1.958427811453749
+     ]
+    ],
+    "speed_mps": 0.26437086350763384,
+    "dwell_s": [
+     19.22550734039716,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1131972657596223,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 19.22550734039716,
+    "planned_hidden_scans_12s": 50,
+    "dist_from_cue_m": 0.49737608514052856,
+    "waypoints": [
+     [
+      8.543823419809998,
+      -1.1830320525695068
+     ],
+     [
+      6.7145588446614015,
+      1.958427811453749
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    1,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t01_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t01",
+   "cluster_id": "stress_t01",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.543823419809998,
+      1.1830320525695068
+     ],
+     [
+      -6.7145588446614015,
+      -1.958427811453749
+     ]
+    ],
+    "speed_mps": 0.26437086350763384,
+    "dwell_s": [
+     19.22550734039716,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1131972657596223,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 19.22550734039716,
+    "planned_hidden_scans_12s": 50,
+    "dist_from_cue_m": 0.49737608514052856,
+    "waypoints": [
+     [
+      8.543823419809998,
+      -1.1830320525695068
+     ],
+     [
+      6.7145588446614015,
+      1.958427811453749
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    1,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t01_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t01",
+   "cluster_id": "stress_t01",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.619675420200863,
+      1.190189198108759
+     ],
+     [
+      -4.999562997478467,
+      -1.1823850036984402
+     ]
+    ],
+    "speed_mps": 0.33565375344468684,
+    "dwell_s": [
+     16.236520395721353,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.180392592406314,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 16.236520395721353,
+    "planned_hidden_scans_12s": 17,
+    "dist_from_cue_m": 0.4484738178665825,
+    "waypoints": [
+     [
+      8.619675420200863,
+      -1.190189198108759
+     ],
+     [
+      4.999562997478467,
+      1.1823850036984402
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    1,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t01_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t01",
+   "cluster_id": "stress_t01",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.619675420200863,
+      1.190189198108759
+     ],
+     [
+      -4.999562997478467,
+      -1.1823850036984402
+     ]
+    ],
+    "speed_mps": 0.33565375344468684,
+    "dwell_s": [
+     16.236520395721353,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.180392592406314,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 16.236520395721353,
+    "planned_hidden_scans_12s": 17,
+    "dist_from_cue_m": 0.4484738178665825,
+    "waypoints": [
+     [
+      8.619675420200863,
+      -1.190189198108759
+     ],
+     [
+      4.999562997478467,
+      1.1823850036984402
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    1,
+    2,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t02_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t02",
+   "cluster_id": "stress_t02",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.318972627075363,
+      1.1494944267424607
+     ],
+     [
+      -10.287185501959813,
+      -1.3752832890318576
+     ]
+    ],
+    "speed_mps": 0.90444349056345,
+    "dwell_s": [
+     16.444227779984335,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1748123627207907,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 16.444227779984335,
+    "planned_hidden_scans_12s": 44,
+    "dist_from_cue_m": 0.6804741462160546,
+    "waypoints": [
+     [
+      -8.318972627075363,
+      1.1494944267424607
+     ],
+     [
+      -10.287185501959813,
+      -1.3752832890318576
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    2,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t02_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t02",
+   "cluster_id": "stress_t02",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.318972627075363,
+      1.1494944267424607
+     ],
+     [
+      -10.287185501959813,
+      -1.3752832890318576
+     ]
+    ],
+    "speed_mps": 0.90444349056345,
+    "dwell_s": [
+     16.444227779984335,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.1748123627207907,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 16.444227779984335,
+    "planned_hidden_scans_12s": 44,
+    "dist_from_cue_m": 0.6804741462160546,
+    "waypoints": [
+     [
+      -8.318972627075363,
+      1.1494944267424607
+     ],
+     [
+      -10.287185501959813,
+      -1.3752832890318576
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    2,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t02_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t02",
+   "cluster_id": "stress_t02",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.325947539179626,
+      1.1880865142153625
+     ],
+     [
+      -5.624999999999924,
+      1.2249999999999814
+     ],
+     [
+      -5.053606758495755,
+      1.7568069788023102
+     ]
+    ],
+    "speed_mps": 0.21271588104246197,
+    "dwell_s": [
+     25.895274271699858,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.19598159028066,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 25.895274271699858,
+    "planned_hidden_scans_12s": 53,
+    "dist_from_cue_m": 0.65140849485857,
+    "waypoints": [
+     [
+      -8.325947539179626,
+      1.1880865142153625
+     ],
+     [
+      -5.624999999999924,
+      1.2249999999999814
+     ],
+     [
+      -5.053606758495755,
+      1.7568069788023102
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    2,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t02_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t02",
+   "cluster_id": "stress_t02",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.325947539179626,
+      1.1880865142153625
+     ],
+     [
+      -5.624999999999924,
+      1.2249999999999814
+     ],
+     [
+      -5.053606758495755,
+      1.7568069788023102
+     ]
+    ],
+    "speed_mps": 0.21271588104246197,
+    "dwell_s": [
+     25.895274271699858,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.19598159028066,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 25.895274271699858,
+    "planned_hidden_scans_12s": 53,
+    "dist_from_cue_m": 0.65140849485857,
+    "waypoints": [
+     [
+      -8.325947539179626,
+      1.1880865142153625
+     ],
+     [
+      -5.624999999999924,
+      1.2249999999999814
+     ],
+     [
+      -5.053606758495755,
+      1.7568069788023102
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    2,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t02_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t02",
+   "cluster_id": "stress_t02",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.553721795931278,
+      1.1718497865879265
+     ],
+     [
+      -9.524999999999979,
+      -1.2750000000000097
+     ],
+     [
+      -9.548431751969432,
+      -2.107378320582467
+     ]
+    ],
+    "speed_mps": 0.28885404795587066,
+    "dwell_s": [
+     15.332887475393775,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.4003351801151427,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 15.332887475393775,
+    "planned_hidden_scans_12s": 38,
+    "dist_from_cue_m": 0.5003107722010267,
+    "waypoints": [
+     [
+      -8.553721795931278,
+      1.1718497865879265
+     ],
+     [
+      -9.524999999999979,
+      -1.2750000000000097
+     ],
+     [
+      -9.548431751969432,
+      -2.107378320582467
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    2,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t02_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t02",
+   "cluster_id": "stress_t02",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.553721795931278,
+      1.1718497865879265
+     ],
+     [
+      -9.524999999999979,
+      -1.2750000000000097
+     ],
+     [
+      -9.548431751969432,
+      -2.107378320582467
+     ]
+    ],
+    "speed_mps": 0.28885404795587066,
+    "dwell_s": [
+     15.332887475393775,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.4003351801151427,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 15.332887475393775,
+    "planned_hidden_scans_12s": 38,
+    "dist_from_cue_m": 0.5003107722010267,
+    "waypoints": [
+     [
+      -8.553721795931278,
+      1.1718497865879265
+     ],
+     [
+      -9.524999999999979,
+      -1.2750000000000097
+     ],
+     [
+      -9.548431751969432,
+      -2.107378320582467
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    2,
+    2,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t03_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t03",
+   "cluster_id": "stress_t03",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.605238076476038,
+      1.186126689485993
+     ],
+     [
+      -9.524999999999979,
+      -1.3250000000000095
+     ],
+     [
+      -9.743192410871181,
+      -2.738384901731818
+     ]
+    ],
+    "speed_mps": 1.0839075558450677,
+    "dwell_s": [
+     19.2127844717662,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 4.721743038649462,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 19.2127844717662,
+    "planned_hidden_scans_12s": 6,
+    "dist_from_cue_m": 0.4594897722879945,
+    "waypoints": [
+     [
+      8.605238076476038,
+      -1.186126689485993
+     ],
+     [
+      9.524999999999979,
+      1.3250000000000095
+     ],
+     [
+      9.743192410871181,
+      2.738384901731818
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    3,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t03_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t03",
+   "cluster_id": "stress_t03",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.605238076476038,
+      1.186126689485993
+     ],
+     [
+      -9.524999999999979,
+      -1.3250000000000095
+     ],
+     [
+      -9.743192410871181,
+      -2.738384901731818
+     ]
+    ],
+    "speed_mps": 1.0839075558450677,
+    "dwell_s": [
+     19.2127844717662,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 4.721743038649462,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 19.2127844717662,
+    "planned_hidden_scans_12s": 6,
+    "dist_from_cue_m": 0.4594897722879945,
+    "waypoints": [
+     [
+      8.605238076476038,
+      -1.186126689485993
+     ],
+     [
+      9.524999999999979,
+      1.3250000000000095
+     ],
+     [
+      9.743192410871181,
+      2.738384901731818
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    3,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t03_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t03",
+   "cluster_id": "stress_t03",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.48070710194885,
+      1.1828542013356311
+     ],
+     [
+      -5.064536017934213,
+      0.9104151970152754
+     ]
+    ],
+    "speed_mps": 0.2518306200673229,
+    "dwell_s": [
+     20.420942810663213,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.3408847044428045,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 20.420942810663213,
+    "planned_hidden_scans_12s": 12,
+    "dist_from_cue_m": 0.5386609062862577,
+    "waypoints": [
+     [
+      8.48070710194885,
+      -1.1828542013356311
+     ],
+     [
+      5.064536017934213,
+      -0.9104151970152754
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    3,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t03_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t03",
+   "cluster_id": "stress_t03",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.48070710194885,
+      1.1828542013356311
+     ],
+     [
+      -5.064536017934213,
+      0.9104151970152754
+     ]
+    ],
+    "speed_mps": 0.2518306200673229,
+    "dwell_s": [
+     20.420942810663213,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.3408847044428045,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 20.420942810663213,
+    "planned_hidden_scans_12s": 12,
+    "dist_from_cue_m": 0.5386609062862577,
+    "waypoints": [
+     [
+      8.48070710194885,
+      -1.1828542013356311
+     ],
+     [
+      5.064536017934213,
+      -0.9104151970152754
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    3,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t03_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t03",
+   "cluster_id": "stress_t03",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -7.926309745368393,
+      1.050580834380145
+     ],
+     [
+      -3.192930588076262,
+      0.7128772146758988
+     ]
+    ],
+    "speed_mps": 0.3000644506906685,
+    "dwell_s": [
+     16.56497829345276,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.32758891934683,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 16.56497829345276,
+    "planned_hidden_scans_12s": 5,
+    "dist_from_cue_m": 1.0621766085594373,
+    "waypoints": [
+     [
+      7.926309745368393,
+      -1.050580834380145
+     ],
+     [
+      3.192930588076262,
+      -0.7128772146758988
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    3,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t03_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t03",
+   "cluster_id": "stress_t03",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -7.926309745368393,
+      1.050580834380145
+     ],
+     [
+      -3.192930588076262,
+      0.7128772146758988
+     ]
+    ],
+    "speed_mps": 0.3000644506906685,
+    "dwell_s": [
+     16.56497829345276,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.32758891934683,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 16.56497829345276,
+    "planned_hidden_scans_12s": 5,
+    "dist_from_cue_m": 1.0621766085594373,
+    "waypoints": [
+     [
+      7.926309745368393,
+      -1.050580834380145
+     ],
+     [
+      3.192930588076262,
+      -0.7128772146758988
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    3,
+    2,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t04_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t04",
+   "cluster_id": "stress_t04",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.515636806421572,
+      1.17677721589528
+     ],
+     [
+      -4.401295839375934,
+      -2.515531163313346
+     ]
+    ],
+    "speed_mps": 0.7958630071668199,
+    "dwell_s": [
+     15.101354619534188,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.5175352041659542,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 15.101354619534188,
+    "planned_hidden_scans_12s": 12,
+    "dist_from_cue_m": 0.5199808948414157,
+    "waypoints": [
+     [
+      -8.515636806421572,
+      1.17677721589528
+     ],
+     [
+      -4.401295839375934,
+      -2.515531163313346
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    4,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t04_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t04",
+   "cluster_id": "stress_t04",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.515636806421572,
+      1.17677721589528
+     ],
+     [
+      -4.401295839375934,
+      -2.515531163313346
+     ]
+    ],
+    "speed_mps": 0.7958630071668199,
+    "dwell_s": [
+     15.101354619534188,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.5175352041659542,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 15.101354619534188,
+    "planned_hidden_scans_12s": 12,
+    "dist_from_cue_m": 0.5199808948414157,
+    "waypoints": [
+     [
+      -8.515636806421572,
+      1.17677721589528
+     ],
+     [
+      -4.401295839375934,
+      -2.515531163313346
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    4,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t04_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t04",
+   "cluster_id": "stress_t04",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.34793986196242,
+      1.165128344877774
+     ],
+     [
+      -8.356554048668556,
+      -3.148999831865201
+     ]
+    ],
+    "speed_mps": 0.3877033017445745,
+    "dwell_s": [
+     15.885686147115134,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.662823304437451,
+    "attempts": 2,
+    "placement": "cue_stress",
+    "hold_until_s": 15.885686147115134,
+    "planned_hidden_scans_12s": 22,
+    "dist_from_cue_m": 0.6481197079852969,
+    "waypoints": [
+     [
+      -8.34793986196242,
+      1.165128344877774
+     ],
+     [
+      -8.356554048668556,
+      -3.148999831865201
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    4,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t04_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t04",
+   "cluster_id": "stress_t04",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.34793986196242,
+      1.165128344877774
+     ],
+     [
+      -8.356554048668556,
+      -3.148999831865201
+     ]
+    ],
+    "speed_mps": 0.3877033017445745,
+    "dwell_s": [
+     15.885686147115134,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.662823304437451,
+    "attempts": 2,
+    "placement": "cue_stress",
+    "hold_until_s": 15.885686147115134,
+    "planned_hidden_scans_12s": 22,
+    "dist_from_cue_m": 0.6481197079852969,
+    "waypoints": [
+     [
+      -8.34793986196242,
+      1.165128344877774
+     ],
+     [
+      -8.356554048668556,
+      -3.148999831865201
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    4,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t04_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t04",
+   "cluster_id": "stress_t04",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.313236638326476,
+      1.097440936253644
+     ],
+     [
+      -10.216579972279193,
+      -2.516752877151184
+     ]
+    ],
+    "speed_mps": 0.3516556919899161,
+    "dwell_s": [
+     18.8826301640763,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.5461926709277125,
+    "attempts": 3,
+    "placement": "cue_stress",
+    "hold_until_s": 18.8826301640763,
+    "planned_hidden_scans_12s": 7,
+    "dist_from_cue_m": 0.718454985229665,
+    "waypoints": [
+     [
+      -8.313236638326476,
+      1.097440936253644
+     ],
+     [
+      -10.216579972279193,
+      -2.516752877151184
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    4,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t04_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t04",
+   "cluster_id": "stress_t04",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.313236638326476,
+      1.097440936253644
+     ],
+     [
+      -10.216579972279193,
+      -2.516752877151184
+     ]
+    ],
+    "speed_mps": 0.3516556919899161,
+    "dwell_s": [
+     18.8826301640763,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.5461926709277125,
+    "attempts": 3,
+    "placement": "cue_stress",
+    "hold_until_s": 18.8826301640763,
+    "planned_hidden_scans_12s": 7,
+    "dist_from_cue_m": 0.718454985229665,
+    "waypoints": [
+     [
+      -8.313236638326476,
+      1.097440936253644
+     ],
+     [
+      -10.216579972279193,
+      -2.516752877151184
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    4,
+    2,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t05_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t05",
+   "cluster_id": "stress_t05",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.431937371702372,
+      1.17186226016126
+     ],
+     [
+      -10.318982184129576,
+      -2.881473669003388
+     ]
+    ],
+    "speed_mps": 0.7310926793332999,
+    "dwell_s": [
+     20.540940900009986,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.7718885266338718,
+    "attempts": 3,
+    "placement": "cue_stress",
+    "hold_until_s": 20.540940900009986,
+    "planned_hidden_scans_12s": 10,
+    "dist_from_cue_m": 0.5807722431912602,
+    "waypoints": [
+     [
+      8.431937371702372,
+      -1.17186226016126
+     ],
+     [
+      10.318982184129576,
+      2.881473669003388
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    5,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t05_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t05",
+   "cluster_id": "stress_t05",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.431937371702372,
+      1.17186226016126
+     ],
+     [
+      -10.318982184129576,
+      -2.881473669003388
+     ]
+    ],
+    "speed_mps": 0.7310926793332999,
+    "dwell_s": [
+     20.540940900009986,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.7718885266338718,
+    "attempts": 3,
+    "placement": "cue_stress",
+    "hold_until_s": 20.540940900009986,
+    "planned_hidden_scans_12s": 10,
+    "dist_from_cue_m": 0.5807722431912602,
+    "waypoints": [
+     [
+      8.431937371702372,
+      -1.17186226016126
+     ],
+     [
+      10.318982184129576,
+      2.881473669003388
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    5,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t05_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t05",
+   "cluster_id": "stress_t05",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.476549010754532,
+      0.9862581927286728
+     ],
+     [
+      -7.424999999999949,
+      1.1749999999999816
+     ],
+     [
+      -7.274999999999947,
+      1.324999999999981
+     ],
+     [
+      -7.174999999999946,
+      1.4249999999999807
+     ],
+     [
+      -6.286828908215281,
+      3.396430485974539
+     ]
+    ],
+    "speed_mps": 0.2375912014119328,
+    "dwell_s": [
+     26.215805135000746,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     4
+    ],
+    "min_dist_to_robot_m": 1.9615790138239897,
+    "attempts": 2,
+    "placement": "cue_stress",
+    "hold_until_s": 26.215805135000746,
+    "planned_hidden_scans_12s": 26,
+    "dist_from_cue_m": 0.6971962112615983,
+    "waypoints": [
+     [
+      8.476549010754532,
+      -0.9862581927286728
+     ],
+     [
+      7.424999999999949,
+      -1.1749999999999816
+     ],
+     [
+      7.274999999999947,
+      -1.324999999999981
+     ],
+     [
+      7.174999999999946,
+      -1.4249999999999807
+     ],
+     [
+      6.286828908215281,
+      -3.396430485974539
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    5,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t05_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t05",
+   "cluster_id": "stress_t05",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.476549010754532,
+      0.9862581927286728
+     ],
+     [
+      -7.424999999999949,
+      1.1749999999999816
+     ],
+     [
+      -7.274999999999947,
+      1.324999999999981
+     ],
+     [
+      -7.174999999999946,
+      1.4249999999999807
+     ],
+     [
+      -6.286828908215281,
+      3.396430485974539
+     ]
+    ],
+    "speed_mps": 0.2375912014119328,
+    "dwell_s": [
+     26.215805135000746,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     4
+    ],
+    "min_dist_to_robot_m": 1.9615790138239897,
+    "attempts": 2,
+    "placement": "cue_stress",
+    "hold_until_s": 26.215805135000746,
+    "planned_hidden_scans_12s": 26,
+    "dist_from_cue_m": 0.6971962112615983,
+    "waypoints": [
+     [
+      8.476549010754532,
+      -0.9862581927286728
+     ],
+     [
+      7.424999999999949,
+      -1.1749999999999816
+     ],
+     [
+      7.274999999999947,
+      -1.324999999999981
+     ],
+     [
+      7.174999999999946,
+      -1.4249999999999807
+     ],
+     [
+      6.286828908215281,
+      -3.396430485974539
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    5,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t05_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t05",
+   "cluster_id": "stress_t05",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.476382526623148,
+      1.1487967557669654
+     ],
+     [
+      -3.359677545909178,
+      -1.061811628525537
+     ]
+    ],
+    "speed_mps": 0.39884044138755304,
+    "dwell_s": [
+     26.74086738121111,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.0546342088559153,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 26.74086738121111,
+    "planned_hidden_scans_12s": 12,
+    "dist_from_cue_m": 0.5667796942439507,
+    "waypoints": [
+     [
+      8.476382526623148,
+      -1.1487967557669654
+     ],
+     [
+      3.359677545909178,
+      1.061811628525537
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    5,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t05_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t05",
+   "cluster_id": "stress_t05",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.476382526623148,
+      1.1487967557669654
+     ],
+     [
+      -3.359677545909178,
+      -1.061811628525537
+     ]
+    ],
+    "speed_mps": 0.39884044138755304,
+    "dwell_s": [
+     26.74086738121111,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.0546342088559153,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 26.74086738121111,
+    "planned_hidden_scans_12s": 12,
+    "dist_from_cue_m": 0.5667796942439507,
+    "waypoints": [
+     [
+      8.476382526623148,
+      -1.1487967557669654
+     ],
+     [
+      3.359677545909178,
+      1.061811628525537
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    5,
+    2,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t06_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t06",
+   "cluster_id": "stress_t06",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.139177725462991,
+      1.1215303992682064
+     ],
+     [
+      -7.401639992503596,
+      -1.9407980622313517
+     ]
+    ],
+    "speed_mps": 0.8905683714492878,
+    "dwell_s": [
+     33.96962773237158,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.2310908731285055,
+    "attempts": 2,
+    "placement": "cue_stress",
+    "hold_until_s": 33.96962773237158,
+    "planned_hidden_scans_12s": 8,
+    "dist_from_cue_m": 0.8431506299385766,
+    "waypoints": [
+     [
+      -8.139177725462991,
+      1.1215303992682064
+     ],
+     [
+      -7.401639992503596,
+      -1.9407980622313517
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    6,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t06_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t06",
+   "cluster_id": "stress_t06",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.139177725462991,
+      1.1215303992682064
+     ],
+     [
+      -7.401639992503596,
+      -1.9407980622313517
+     ]
+    ],
+    "speed_mps": 0.8905683714492878,
+    "dwell_s": [
+     33.96962773237158,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.2310908731285055,
+    "attempts": 2,
+    "placement": "cue_stress",
+    "hold_until_s": 33.96962773237158,
+    "planned_hidden_scans_12s": 8,
+    "dist_from_cue_m": 0.8431506299385766,
+    "waypoints": [
+     [
+      -8.139177725462991,
+      1.1215303992682064
+     ],
+     [
+      -7.401639992503596,
+      -1.9407980622313517
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    6,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t06_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t06",
+   "cluster_id": "stress_t06",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.534762274425708,
+      1.1543076833166646
+     ],
+     [
+      -6.6749999999999385,
+      1.2249999999999814
+     ],
+     [
+      -4.821702017430221,
+      3.085962363592305
+     ]
+    ],
+    "speed_mps": 0.32941573299854066,
+    "dwell_s": [
+     35.56413053636487,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.04309393195908,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 35.56413053636487,
+    "planned_hidden_scans_12s": 13,
+    "dist_from_cue_m": 0.5256965369313786,
+    "waypoints": [
+     [
+      -8.534762274425708,
+      1.1543076833166646
+     ],
+     [
+      -6.6749999999999385,
+      1.2249999999999814
+     ],
+     [
+      -4.821702017430221,
+      3.085962363592305
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    6,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t06_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t06",
+   "cluster_id": "stress_t06",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.534762274425708,
+      1.1543076833166646
+     ],
+     [
+      -6.6749999999999385,
+      1.2249999999999814
+     ],
+     [
+      -4.821702017430221,
+      3.085962363592305
+     ]
+    ],
+    "speed_mps": 0.32941573299854066,
+    "dwell_s": [
+     35.56413053636487,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.04309393195908,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 35.56413053636487,
+    "planned_hidden_scans_12s": 13,
+    "dist_from_cue_m": 0.5256965369313786,
+    "waypoints": [
+     [
+      -8.534762274425708,
+      1.1543076833166646
+     ],
+     [
+      -6.6749999999999385,
+      1.2249999999999814
+     ],
+     [
+      -4.821702017430221,
+      3.085962363592305
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    6,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t06_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t06",
+   "cluster_id": "stress_t06",
+   "true_wing": "A",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.26712295936272,
+      1.0715967927842707
+     ],
+     [
+      -10.586835232095597,
+      -1.947703289820112
+     ]
+    ],
+    "speed_mps": 0.21108028117582028,
+    "dwell_s": [
+     30.698832234771388,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.36827700552491,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 30.698832234771388,
+    "planned_hidden_scans_12s": 7,
+    "dist_from_cue_m": 0.7701690941196978,
+    "waypoints": [
+     [
+      -8.26712295936272,
+      1.0715967927842707
+     ],
+     [
+      -10.586835232095597,
+      -1.947703289820112
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    6,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t06_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t06",
+   "cluster_id": "stress_t06",
+   "true_wing": "A",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.26712295936272,
+      1.0715967927842707
+     ],
+     [
+      -10.586835232095597,
+      -1.947703289820112
+     ]
+    ],
+    "speed_mps": 0.21108028117582028,
+    "dwell_s": [
+     30.698832234771388,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 2.36827700552491,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 30.698832234771388,
+    "planned_hidden_scans_12s": 7,
+    "dist_from_cue_m": 0.7701690941196978,
+    "waypoints": [
+     [
+      -8.26712295936272,
+      1.0715967927842707
+     ],
+     [
+      -10.586835232095597,
+      -1.947703289820112
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    6,
+    2,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t07_person_d015",
+   "split": "stress",
+   "traj_id": "stress_t07",
+   "cluster_id": "stress_t07",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.376459434555578,
+      1.1404981952299087
+     ],
+     [
+      -6.6749999999999385,
+      1.2249999999999814
+     ],
+     [
+      -4.708054249082517,
+      3.191538463967335
+     ]
+    ],
+    "speed_mps": 1.0307070279552684,
+    "dwell_s": [
+     34.0267541239961,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.5393360633044981,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 34.0267541239961,
+    "planned_hidden_scans_12s": 10,
+    "dist_from_cue_m": 0.6426760346161114,
+    "waypoints": [
+     [
+      8.376459434555578,
+      -1.1404981952299087
+     ],
+     [
+      6.6749999999999385,
+      -1.2249999999999814
+     ],
+     [
+      4.708054249082517,
+      -3.191538463967335
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    7,
+    0,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t07_person_d030",
+   "split": "stress",
+   "traj_id": "stress_t07",
+   "cluster_id": "stress_t07",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "person",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "person",
+    "waypoints_wingA": [
+     [
+      -8.376459434555578,
+      1.1404981952299087
+     ],
+     [
+      -6.6749999999999385,
+      1.2249999999999814
+     ],
+     [
+      -4.708054249082517,
+      3.191538463967335
+     ]
+    ],
+    "speed_mps": 1.0307070279552684,
+    "dwell_s": [
+     34.0267541239961,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.5393360633044981,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 34.0267541239961,
+    "planned_hidden_scans_12s": 10,
+    "dist_from_cue_m": 0.6426760346161114,
+    "waypoints": [
+     [
+      8.376459434555578,
+      -1.1404981952299087
+     ],
+     [
+      6.6749999999999385,
+      -1.2249999999999814
+     ],
+     [
+      4.708054249082517,
+      -3.191538463967335
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    7,
+    0,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t07_box_d015",
+   "split": "stress",
+   "traj_id": "stress_t07",
+   "cluster_id": "stress_t07",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.351011112287331,
+      1.147294989951796
+     ],
+     [
+      -5.974999999999929,
+      1.2749999999999813
+     ],
+     [
+      -5.382178781097411,
+      1.8566969011694228
+     ]
+    ],
+    "speed_mps": 0.28640859424845705,
+    "dwell_s": [
+     26.646548693226944,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.0980756646613428,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 26.646548693226944,
+    "planned_hidden_scans_12s": 16,
+    "dist_from_cue_m": 0.6572073384260559,
+    "waypoints": [
+     [
+      8.351011112287331,
+      -1.147294989951796
+     ],
+     [
+      5.974999999999929,
+      -1.2749999999999813
+     ],
+     [
+      5.382178781097411,
+      -1.8566969011694228
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    7,
+    1,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t07_box_d030",
+   "split": "stress",
+   "traj_id": "stress_t07",
+   "cluster_id": "stress_t07",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "box",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "box",
+    "waypoints_wingA": [
+     [
+      -8.351011112287331,
+      1.147294989951796
+     ],
+     [
+      -5.974999999999929,
+      1.2749999999999813
+     ],
+     [
+      -5.382178781097411,
+      1.8566969011694228
+     ]
+    ],
+    "speed_mps": 0.28640859424845705,
+    "dwell_s": [
+     26.646548693226944,
+     0.0,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     2
+    ],
+    "min_dist_to_robot_m": 1.0980756646613428,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 26.646548693226944,
+    "planned_hidden_scans_12s": 16,
+    "dist_from_cue_m": 0.6572073384260559,
+    "waypoints": [
+     [
+      8.351011112287331,
+      -1.147294989951796
+     ],
+     [
+      5.974999999999929,
+      -1.2749999999999813
+     ],
+     [
+      5.382178781097411,
+      -1.8566969011694228
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    7,
+    1,
+    30
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t07_chair_d015",
+   "split": "stress",
+   "traj_id": "stress_t07",
+   "cluster_id": "stress_t07",
+   "true_wing": "B",
+   "delta_m": 0.15,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d015.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d015.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.507342088440291,
+      1.0773802889592257
+     ],
+     [
+      -6.238204593097018,
+      -0.9244290929926358
+     ]
+    ],
+    "speed_mps": 0.3634088689625362,
+    "dwell_s": [
+     27.612733879168182,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.2815330462352055,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 27.612733879168182,
+    "planned_hidden_scans_12s": 6,
+    "dist_from_cue_m": 0.6041852540163197,
+    "waypoints": [
+     [
+      8.507342088440291,
+      -1.0773802889592257
+     ],
+     [
+      6.238204593097018,
+      0.9244290929926358
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    7,
+    2,
+    15
+   ]
+  },
+  {
+   "episode_id": "s1st_stress_t07_chair_d030",
+   "split": "stress",
+   "traj_id": "stress_t07",
+   "cluster_id": "stress_t07",
+   "true_wing": "B",
+   "delta_m": 0.3,
+   "cue_mode": "jamb_shift",
+   "category": "chair",
+   "set": "stress",
+   "scene_usd": "assets/scenes/s1_twin_wings_jamb_shift_d030.usda",
+   "map_yaml": "maps/s1_twin_wings_jamb_shift_d030.yaml",
+   "duration_s": 60.0,
+   "occluder": {
+    "kind": "chair",
+    "waypoints_wingA": [
+     [
+      -8.507342088440291,
+      1.0773802889592257
+     ],
+     [
+      -6.238204593097018,
+      -0.9244290929926358
+     ]
+    ],
+    "speed_mps": 0.3634088689625362,
+    "dwell_s": [
+     27.612733879168182,
+     0.0
+    ],
+    "goal_indices": [
+     0,
+     1
+    ],
+    "min_dist_to_robot_m": 1.2815330462352055,
+    "attempts": 1,
+    "placement": "cue_stress",
+    "hold_until_s": 27.612733879168182,
+    "planned_hidden_scans_12s": 6,
+    "dist_from_cue_m": 0.6041852540163197,
+    "waypoints": [
+     [
+      8.507342088440291,
+      -1.0773802889592257
+     ],
+     [
+      6.238204593097018,
+      0.9244290929926358
+     ]
+    ]
+   },
+   "seed_entropy": "20261208",
+   "seed_spawn_key": [
+    7,
+    2,
+    30
+   ]
+  }
+ ],
+ "sha256": "bdc22404c73fe1b5a503cc1bc5bc4833260832c94b8525e93c8a0f47a33f76aa"
+}

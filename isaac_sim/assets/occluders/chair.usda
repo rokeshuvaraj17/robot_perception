@@ -1,0 +1,110 @@
+#usda 1.0
+(
+    customLayerData = {
+        string "ssol:occluder" = "chair"
+        double "ssol:scan_height_m" = 0.2
+        string "ssol:source" = "sim/scenes/occluders.py"
+    }
+    defaultPrim = "chair"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "chair"
+{
+    def "Looks"
+    {
+        def Material "mat"
+        {
+            token outputs:surface.connect = </chair/Looks/mat/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.25, 0.45, 0.85)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+    }
+
+    def Xform "geom"
+    {
+        def Cylinder "leg_0" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.43
+            rel material:binding = </chair/Looks/mat>
+            color3f[] primvars:displayColor = [(0.25, 0.45, 0.85)]
+            double radius = 0.02
+            double3 xformOp:translate = (0.16, 0.16, 0.215)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "leg_1" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.43
+            rel material:binding = </chair/Looks/mat>
+            color3f[] primvars:displayColor = [(0.25, 0.45, 0.85)]
+            double radius = 0.02
+            double3 xformOp:translate = (0.16, -0.16, 0.215)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "leg_2" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.43
+            rel material:binding = </chair/Looks/mat>
+            color3f[] primvars:displayColor = [(0.25, 0.45, 0.85)]
+            double radius = 0.02
+            double3 xformOp:translate = (-0.16, -0.16, 0.215)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "leg_3" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.43
+            rel material:binding = </chair/Looks/mat>
+            color3f[] primvars:displayColor = [(0.25, 0.45, 0.85)]
+            double radius = 0.02
+            double3 xformOp:translate = (-0.16, 0.16, 0.215)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cube "seat" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </chair/Looks/mat>
+            color3f[] primvars:displayColor = [(0.25, 0.45, 0.85)]
+            double size = 1
+            float3 xformOp:scale = (0.4, 0.4, 0.03)
+            double3 xformOp:translate = (0, 0, 0.445)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "backrest" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </chair/Looks/mat>
+            color3f[] primvars:displayColor = [(0.25, 0.45, 0.85)]
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.4, 0.44)
+            double3 xformOp:translate = (-0.18, 0, 0.68)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+}
+
